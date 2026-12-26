@@ -34,6 +34,7 @@ jobs:
           mkdir -p "$worktree_dir/daily-images"
           cp -R "$snapshot_dir/." "$worktree_dir/daily-images/"
           touch "$worktree_dir/.nojekyll"
+          # Keep automated commits attributed to the repository owner.
           git -C "$worktree_dir" config user.email "abc3556001@163.com"
           git -C "$worktree_dir" config user.name "BInBilibili"
           git -C "$worktree_dir" add .
@@ -46,6 +47,7 @@ jobs:
             echo "README is already up to date"
             exit 0
           fi
+          # Keep automated commits attributed to the repository owner.
           git config user.email "abc3556001@163.com"
           git config user.name "BInBilibili"
           git add README.md
