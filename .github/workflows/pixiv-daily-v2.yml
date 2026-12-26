@@ -34,8 +34,8 @@ jobs:
           mkdir -p "$worktree_dir/daily-images"
           cp -R "$snapshot_dir/." "$worktree_dir/daily-images/"
           touch "$worktree_dir/.nojekyll"
-          git -C "$worktree_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C "$worktree_dir" config user.name "github-actions[bot]"
+          git -C "$worktree_dir" config user.email "abc3556001@163.com"
+          git -C "$worktree_dir" config user.name "BInBilibili"
           git -C "$worktree_dir" add .
           git -C "$worktree_dir" commit -m "Publish current Pixiv originals"
           git -C "$worktree_dir" push --force origin HEAD:daily-images
@@ -46,8 +46,8 @@ jobs:
             echo "README is already up to date"
             exit 0
           fi
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
+          git config user.email "abc3556001@163.com"
+          git config user.name "BInBilibili"
           git add README.md
           git commit -m "Update Pixiv daily rankings"
           git push
