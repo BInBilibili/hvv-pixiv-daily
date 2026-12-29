@@ -1,6 +1,6 @@
 # hvv-pixiv-daily
 
-Update: 2026-12-28 (Pixiv daily ranking)
+Update: 2026-12-29 (Pixiv daily ranking)
 
 **壁纸 日榜 Top 10**
 
